@@ -1,0 +1,3 @@
+- [Tutorials](https://wiki.wxwidgets.org/Guides_%26_Tutorials)
+- [Using namespaces](https://wiki.wxwidgets.org/Namespaces)
+- [Coding Guidelines](https://www.wxwidgets.org/develop/coding-guidelines/)
